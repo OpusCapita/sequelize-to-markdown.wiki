@@ -1,6 +1,6 @@
 # API DefaultConfig
 
-```
+```JS
 {
     fieldBlacklist : [ ],
     models : {
