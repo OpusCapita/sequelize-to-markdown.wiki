@@ -9,11 +9,11 @@
 ## Functions
 
 <dl>
-<dt><a href="#render">render()</a></dt>
+<dt><a href="#render">render(config)</a></dt>
 <dd><p>Parses and renders sequelize models. Depending con the provided configuration, this method will send it&#39;s
 output to different locations.</p>
 </dd>
-<dt><a href="#parse">parse()</a> ⇒ <code>object</code></dt>
+<dt><a href="#parse">parse(config)</a> ⇒ <code>object</code></dt>
 <dd><p>Parses sequelize models and returns a data structure with the required data.</p>
 </dd>
 </dl>
@@ -76,14 +76,24 @@ Enumeration providing a list of all possible file output types.
 
 <a name="render"></a>
 
-## render()
+## render(config)
 Parses and renders sequelize models. Depending con the provided configuration, this method will send it's
 output to different locations.
 
 **Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| config | <code>object</code> | Configuration based on the options provided by [DefaultConfig](#defaultconfig). |
+
 <a name="parse"></a>
 
-## parse() ⇒ <code>object</code>
+## parse(config) ⇒ <code>object</code>
 Parses sequelize models and returns a data structure with the required data.
 
 **Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| config | <code>object</code> | Configuration based on the options provided by [DefaultConfig](#defaultconfig) |
+
