@@ -24,7 +24,7 @@ sq2md --help
 
 ### Config file
 
-```
+```JS
 {
     "fieldBlacklist": [],
     "models": {
