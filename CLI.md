@@ -44,7 +44,8 @@ sq2md --help
         "type": "StdOut",
         "file": {
             "splitting": "AllInOne",
-            "path": null
+            "path": null,
+            "extension": ".md"
         }
     },
     "sequelize": {}
