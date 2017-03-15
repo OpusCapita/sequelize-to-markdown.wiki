@@ -33,8 +33,8 @@ sq2md --help
         "recursive": false,
         "initFunction": null,
         "initConfig": {},
-        "directoryFiler": "/[^\/\.*]/",
-        "fileFilter": "/\.js$/"
+        "directoryFiler": "[^/.*]",
+        "fileFilter": ".js$"
     },
     "input": {
         "templateFile": "templates/default.njk"
