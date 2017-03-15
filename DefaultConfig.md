@@ -9,8 +9,8 @@
         recursive : false,
         initFunction : null,
         initConfig : { },
-        directoryFiler : new RegExp('/[^/.*]/'),
-        fileFilter : new RegExp('.js$')
+        directoryFiler : new RegExp('[^\/\.*]'),
+        fileFilter : new RegExp('\.js$')
     },
     input : {
         templateFile : 'templates/default.njk'
@@ -19,7 +19,8 @@
         type : this.OutputType.ReturnOnly,
         file : {
             splitting : this.FileSplitting.AllInOne,
-            path : null
+            path : null,
+            extension : '.md'
         }
     },
     sequelize : {
