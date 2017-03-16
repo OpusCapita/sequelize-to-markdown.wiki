@@ -73,7 +73,7 @@ Enumeration providing a list of all possible file output types.
 | --- | --- | --- |
 | AllInOne | <code>AllInOne</code> | Put all results into one big file. |
 | OnePerClass | <code>OnePerClass</code> | Create one result file per class/entity. |
-| AsInSource | <code>AsInSource</code> | Output results the way they where defined together in the corresponding source files |
+| AsInSource | <code>AsInSource</code> | Output results the way they where defined together in the corresponding source files. |
 
 <a name="render"></a>
 
