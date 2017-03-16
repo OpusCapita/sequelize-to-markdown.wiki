@@ -3,7 +3,7 @@
 ```
 sq2md --help
 
-  Usage: sq2md [options] <path>
+  Usage: sq2md [options] [path]
 
   Options:
 

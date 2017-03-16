@@ -10,7 +10,7 @@
 
 <dl>
 <dt><a href="#render">render(config)</a></dt>
-<dd><p>Parses and renders sequelize models. Depending con the provided configuration, this method will send it&#39;s
+<dd><p>Parses and renders sequelize models. Depending on the provided configuration, this method will send its
 output to different locations.</p>
 </dd>
 <dt><a href="#parse">parse(config)</a> ⇒ <code>object</code></dt>
@@ -78,7 +78,7 @@ Enumeration providing a list of all possible file output types.
 <a name="render"></a>
 
 ## render(config)
-Parses and renders sequelize models. Depending con the provided configuration, this method will send it's
+Parses and renders sequelize models. Depending on the provided configuration, this method will send its
 output to different locations.
 
 **Kind**: global function  
