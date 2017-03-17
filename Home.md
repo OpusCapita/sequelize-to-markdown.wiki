@@ -45,6 +45,7 @@ Defines a default configuration with all possible configuration options.
 | output.file.splitting | <code>[FileSplitting](#FileSplitting)</code> | Defines on how file output should be generated. |
 | output.file.path | <code>string</code> | Depending on the splitting option a single file or a directory path. |
 | output.file.extension | <code>string</code> | Extension to add to each output file if *path* does not aleady represent a file path. |
+| output.contentFilter | <code>function</code> | Provides a post-render content filter. |
 | sequelize | <code>object</code> | Configuration passed to the constructor of sequelize. |
 
 <a name="OutputType"></a>
