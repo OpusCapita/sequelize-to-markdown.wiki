@@ -40,9 +40,9 @@ Defines a default configuration with all possible configuration options.
 | input | <code>object</code> | Input configuration. |
 | input.templateFile | <code>string</code> | Nunjucks template file used to create templated output. |
 | output | <code>object</code> | Output configuration. |
-| output.type | <code>[OutputType](#OutputType)</code> | Output type configuration. |
+| output.type | [<code>OutputType</code>](#OutputType) | Output type configuration. |
 | output.file | <code>object</code> | Configuration for OutputType.File. |
-| output.file.splitting | <code>[FileSplitting](#FileSplitting)</code> | Defines on how file output should be generated. |
+| output.file.splitting | [<code>FileSplitting</code>](#FileSplitting) | Defines on how file output should be generated. |
 | output.file.path | <code>string</code> | Depending on the splitting option a single file or a directory path. |
 | output.file.extension | <code>string</code> | Extension to add to each output file if *path* does not aleady represent a file path. |
 | output.contentFilter | <code>function</code> | Provides a post-render content filter. |
